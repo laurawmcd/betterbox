@@ -1,7 +1,7 @@
 
 source "https://rubygems.org"
 
-gem "github-pages", group: :jekyll_plugins
+gem "github-pages", ">= 228", group: :jekyll_plugins
 
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
@@ -20,3 +20,9 @@ gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
 # Lock `http_parser.rb` gem to `v0.6.x` on JRuby builds since newer versions of the gem
 # do not have a Java counterpart.
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
+
+gem "csv", "~> 3.4"
+gem "base64", "~> 0.3.0"
+gem "bigdecimal", "~> 4.1"
+gem "logger", "~> 1.6"
+gem "webrick", "~> 1.9"
